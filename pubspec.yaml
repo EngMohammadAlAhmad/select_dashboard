@@ -1,0 +1,59 @@
+name: select_dashboard
+description: "A new Flutter project."
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  internet_connection_checker_plus:
+  dio:
+  shared_preferences:
+  dartz:
+  flutter_bloc:
+  equatable:
+  get_it:
+  bloc_concurrency:
+  go_router:
+  responsive_framework:
+  flutter_svg:
+  cached_network_image:
+  intl:
+  awesome_dialog:
+  flutter_form_builder:
+  form_builder_validators:
+  easy_localization:
+  qr_flutter:
+  image_picker:
+  mobkit_dashed_border:
+  desktop_drop:
+  flutter_secure_storage:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+    - assets/fonts/
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Baloo2
+      fonts:
+        - asset: assets/fonts/Baloo2-Regular.ttf
+    - family: Beiruti
+      fonts:
+        - asset: assets/fonts/Beiruti-Regular.ttf

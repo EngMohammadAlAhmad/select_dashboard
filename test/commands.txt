@@ -1,0 +1,8 @@
+# Run all tests
+flutter test
+
+# Run one specific file
+flutter test test/features/auth/domain/usecases/auth_usecases_test.dart
+
+# Run with verbose output (see each test name)
+flutter test --reporter expanded
